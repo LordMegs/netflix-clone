@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url(https://db.onlinewebfonts.com/c/ef6c4f19c26fbcd2b5202a88ddd932f5?family=Benguiat%2A+Bold);
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+p,h1{
+    color: white;
+}
+header{
+    display: flex;
+    width: 100%;
+    padding: 10px 20px ;
+    justify-content: space-between;
+    align-items: center;
+    position:fixed;
+    top: 0px;
+    background-color: rgba(0, 0, 0, 0);
+    z-index: 9999;
+}
+body{
+    background-color: black;
+}
+.left{
+    display: flex;
+    gap: 40px;
+}
+.left img{
+    width: 100px;
+}
+header ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+header ul>li{
+    list-style: none;
+
+}
+header ul>li>a{
+    text-decoration: none;
+    color: white;
+}
+.hero{
+    width: 100%;
+    height: 85vh;
+    position: relative;
+    top: 0px;
+    
+}
+.hero video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.main{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.228);
+    height: 100%;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+    /* margin-left: 20px; CHANGE THIS PRAGATI... */
+    padding-left: 20PX;  
+    z-index: 2;
+}
+.uppermain h4{
+   font-family: "Benguiat* Bold";
+   color: red;
+   font-size: 4rem;
+}
+.uppermain p{
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+.play{
+    width: 120px;
+    height: 50px;
+    border-radius: 5px;
+    background-color:white ;
+    color: black;
+    font-weight: 900;
+    font-size: large;
+    border-style: none;
+}
+.info{
+    width: 160px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: rgba(128, 128, 128, 0.578);
+    color: white;
+    border: 1px solid black;
+    border-style: none;
+    font-weight: 900;
+    font-size: large;
+    margin-left: 20px;
+}
+button:hover{
+    cursor: pointer;
+}
+
+
+.scroll-section{
+    width: 100%;
+    height: 300px;
+    /* background-color: aliceblue; */
+    z-index: 3;
+    
+    bottom: -150px;
+    padding-left: 40px;
+  
+
+
+}
+
+.scroll-section>h4,p{
+    color: white;
+
+}
+.scroll-section>h1{
+ color: white;
+}
+
+.disc{
+    display: flex;
+    gap: 5px;
+    
+    align-items: center;
+    color: white ;
+
+
+}
+
+.open-close{
+    overflow: hidden;
+   
+}
+
+.open-close>a{
+    margin-left: -100px;
+    transition: all 0.8s ease-out;
+    color: white;
+
+}
+
+.open-close:hover a{
+     margin-left: 4px;
+
+}
+
+.scroll-main-video{
+    width: 100%;
+    height:300px;
+    /* background-color: antiquewhite; */
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    align-items: center;
+    
+
+}
+
+
+
+.video-scroll{
+  width: 300px;
+  height: 150px;
+  background-color: red;
+  flex-shrink: 0;
+  border-radius: 5px;
+  transition: all .5s ease;
+
+ 
+  transition: all .5s ease;
+}
+
+
+.video-scroll:hover{
+  transform: scaleX(1.5) scaleY(2);
+  img{
+    height: 60%;
+  }
+}
+
+
+
+
+
+.video-scroll>img{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.video-scroll-icon span{
+    width: 200px;
+    height: 200x;
+    border-radius: 100%;
+    border: 1px solid white;
+
+}
+footer{
+    height: 300px;
+}
+.social{
+    padding-top: 50px;
+    padding-left: 100px;
+    padding-bottom: 15px;
+    display: flex;
+    gap: 20px;
+}
+.social i{
+    font-size: 25px;
+    color: white;
+}
+footer ul {
+    list-style: none;
+}
+footer  li{
+    padding-bottom: 10px;
+}
+footer a{
+    text-decoration: none;
+    color: darkgray;
+}
+.links{
+    padding-left: 80px;
+    padding-right: 400px;
+    display: flex;
+    justify-content:space-between;
+}
+.links a:hover{
+    text-decoration: underline;
+    
+}
+footer p{
+    padding-top: 20px;
+    padding-left: 80px;
+    font-size: 12px;
+    color: darkgrey;
+}
